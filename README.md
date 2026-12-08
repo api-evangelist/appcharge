@@ -96,11 +96,12 @@ Everything profiled for Appcharge is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Appcharge Events (V2) Webhooks](https://apis.io/asyncapis/appcharge/appcharge-events-asyncapi/)
+- [Appcharge Webhooks](https://apis.io/asyncapis/appcharge/appcharge-webhooks/)
 
 #### Event channels (32)
 
@@ -145,6 +146,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Appcharge Agentic Access](https://apis.io/agentic-access/appcharge/appcharge-agentic-access/)
 
+#### JSON Schema (56)
+
+The data models the API reads and writes.
+
+- [AssetResponse](https://apis.io/schemas/appcharge/appcharge-asset-response/)
+- [AssetUpdate](https://apis.io/schemas/appcharge/appcharge-asset-update/)
+- [Upload via File](https://apis.io/schemas/appcharge/appcharge-asset-upload-via-file/)
+- [Upload via URL](https://apis.io/schemas/appcharge/appcharge-asset-upload-via-url/)
+- [CheckoutSessionRequest](https://apis.io/schemas/appcharge/appcharge-checkout-session-request/)
+- [CheckoutSessionResponse](https://apis.io/schemas/appcharge/appcharge-checkout-session-response/)
+- [ContentItem](https://apis.io/schemas/appcharge/appcharge-content-item/)
+- [CouponResponse](https://apis.io/schemas/appcharge/appcharge-coupon-response/)
+- [CreateContentRequest](https://apis.io/schemas/appcharge/appcharge-create-content-request/)
+- [CreateCouponRequest](https://apis.io/schemas/appcharge/appcharge-create-coupon-request/)
+- [CreateOfferDto](https://apis.io/schemas/appcharge/appcharge-create-offer-dto/)
+- [CreatePopupDto](https://apis.io/schemas/appcharge/appcharge-create-popup-dto/)
+- [CreatePromoCodesRequest](https://apis.io/schemas/appcharge/appcharge-create-promo-codes-request/)
+- [CreateRollingOfferDto](https://apis.io/schemas/appcharge/appcharge-create-rolling-offer-dto/)
+- [CreateStoreRefreshPopupDto](https://apis.io/schemas/appcharge/appcharge-create-store-refresh-popup-dto/)
+- [Emblem Badge](https://apis.io/schemas/appcharge/appcharge-emblem-badge-response/)
+- [Emblem Badge](https://apis.io/schemas/appcharge/appcharge-emblem-badge-update/)
+- [GetAllAssetsResponse](https://apis.io/schemas/appcharge/appcharge-get-all-assets-response/)
+- [GetAllBadgesResponse](https://apis.io/schemas/appcharge/appcharge-get-all-badges-response/)
+- [GetAllOfferDesignsResponse](https://apis.io/schemas/appcharge/appcharge-get-all-offer-designs-response/)
+- [GetAllProductResponse](https://apis.io/schemas/appcharge/appcharge-get-all-product-response/)
+- [GetContentResponse](https://apis.io/schemas/appcharge/appcharge-get-content-response/)
+- [GetContentTranslationsResponse](https://apis.io/schemas/appcharge/appcharge-get-content-translations-response/)
+- [GetOffersResponse](https://apis.io/schemas/appcharge/appcharge-get-offers-response/)
+- [ListPromoCodesResponse](https://apis.io/schemas/appcharge/appcharge-list-promo-codes-response/)
+- …and 31 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Appcharge Context](https://apis.io/jsonld/appcharge/appcharge-context/)
+
 #### Collections (34)
 
 Postman and Open Collection request collections.
@@ -176,11 +214,41 @@ Postman and Open Collection request collections.
 - [Appcharge Assets Offers API](https://apis.io/collections/appcharge/postman-appcharge-offers-api/)
 - …and 9 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (25)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Appcharge Assets Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-assets-api-certification-overlay/)
+- [Appcharge Assets Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-assets-api-phrasing-overlay/)
+- [Appcharge Authentication Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-authentication-api-phrasing-overlay/)
+- [Appcharge Badges Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-badges-api-certification-overlay/)
+- [Appcharge Badges Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-badges-api-phrasing-overlay/)
+- [Appcharge Coupons Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-coupons-api-phrasing-overlay/)
+- [Appcharge General Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-general-api-certification-overlay/)
+- [Appcharge General Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-general-api-phrasing-overlay/)
+- [Appcharge Localization Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-localization-api-certification-overlay/)
+- [Appcharge Localization Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-localization-api-phrasing-overlay/)
+- [Appcharge Offer Designs Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-offer-designs-api-certification-overlay/)
+- [Appcharge Offer Designs Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-offer-designs-api-phrasing-overlay/)
+- [Appcharge Offers Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-offers-api-phrasing-overlay/)
 - [Appcharge Openapi Overlay](https://apis.io/overlays/appcharge/appcharge-openapi-overlay/)
+- [Appcharge Orders Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-orders-api-phrasing-overlay/)
+- [Appcharge Popups Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-popups-api-phrasing-overlay/)
+- [Appcharge Portal Content Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-portal-content-api-certification-overlay/)
+- [Appcharge Portal Content Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-portal-content-api-phrasing-overlay/)
+- [Appcharge Products Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-products-api-certification-overlay/)
+- [Appcharge Products Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-products-api-phrasing-overlay/)
+- [Appcharge Promo Codes Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-promo-codes-api-phrasing-overlay/)
+- [Appcharge Rolling Offers Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-rolling-offers-api-phrasing-overlay/)
+- [Appcharge Store Refresh Popups Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-store-refresh-popups-api-phrasing-overlay/)
+- [Appcharge Triggered Popups Api Certification Overlay](https://apis.io/overlays/appcharge/appcharge-triggered-popups-api-certification-overlay/)
+- [Appcharge Triggered Popups Api Phrasing Overlay](https://apis.io/overlays/appcharge/appcharge-triggered-popups-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Appcharge API Rules](https://apis.io/rules/appcharge/appcharge-rules/)
 
 #### Security (4)
 
@@ -209,6 +277,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://appcharge.com/)
 - [Documentation](https://docs.appcharge.com/)
+- [Getting started](https://docs.appcharge.com/sdks/payment-links/android/setup)
 - [API reference](https://docs.appcharge.com/api-reference/introduction)
 - [Sign up](https://dashboard.appcharge.com)
 - [Support](https://help.appcharge.com/hc/en-us)
@@ -222,18 +291,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 66.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 60.6 |
-| Contract governance | 18.2 |
-| Operational transparency | 65.8 |
+| Contract quality | 67.1 |
+| Contract governance | 31.8 |
+| Operational transparency | 71.4 |
 | Developer ergonomics | 67.9 |
-| Access clarity | 36.8 |
+| Access clarity | 38.3 |
 
-**Agent readiness 60.1** — agent-ready (gated down from agent-native)
+**Agent readiness 61.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -244,9 +313,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -258,6 +327,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 41.1** — Payments
 
