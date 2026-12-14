@@ -72,7 +72,7 @@ Appcharge is a monetization and payments platform (merchant of record) for mobil
 
 Everything profiled for Appcharge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/appcharge/](https://apis.io/providers/appcharge/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (17)
 
 - [Appcharge Assets API](https://apis.io/apis/appcharge/appcharge-assets-api/) — The Assets API from Appcharge — 2 operation(s) for assets.
 - [Appcharge Authentication API](https://apis.io/apis/appcharge/appcharge-authentication-api/) — The Authentication API from Appcharge — 2 operation(s) for authentication.
@@ -91,7 +91,6 @@ Everything profiled for Appcharge is published on APIs.io rather than in this re
 - [Appcharge Rolling Offers API](https://apis.io/apis/appcharge/appcharge-rolling-offers-api/) — The Rolling Offers API from Appcharge — 2 operation(s) for rolling offers.
 - [Appcharge Store Refresh Popups API](https://apis.io/apis/appcharge/appcharge-store-refresh-popups-api/) — The Store Refresh Popups API from Appcharge — 2 operation(s) for store refresh popups.
 - [Appcharge Triggered Popups API](https://apis.io/apis/appcharge/appcharge-triggered-popups-api/) — The Triggered Popups API from Appcharge — 2 operation(s) for triggered popups.
-- [Appcharge Checkout API](https://apis.io/apis/appcharge/appcharge-checkout-api/) — The Checkout API from Appcharge, for checkout.
 
 ### Published properties
 
